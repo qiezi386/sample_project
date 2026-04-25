@@ -1,0 +1,52 @@
+# ====================
+# ESP-IDF 编译产物
+# ====================
+build/
+build_*_*/
+sdkconfig
+sdkconfig.old
+
+# 多配置构建产生的 sdkconfig 文件（如 debug/release 配置）
+# 这些文件都是自动生成的，不应提交
+sdkconfig.*
+!sdkconfig.defaults
+
+# ESP-IDF 组件管理器锁文件
+dependencies.lock
+
+# pytest-embedded 日志文件夹
+pytest_embedded_log/
+
+# idf-ci 构建输出
+build_summary_*.xml
+app_info_*.txt
+size_info_*.txt
+
+# ====================
+# VSCode 配置
+# ====================
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# VSCode 本地历史记录
+.history/
+
+# ====================
+# Python 相关
+# ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ====================
+# Git 相关
+# ====================
+*.orig
+*.log
+*.trace
+*.DS_Store
